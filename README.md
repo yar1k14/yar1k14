@@ -63,9 +63,9 @@ Neural network module for automated tomato and cucumber yield estimation with **
 
 ## 📊 GitHub Stats / Статистика
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=yarn1k14&show_icons=true&theme=tokyonight)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=yar1k14&show_icons=true&theme=tokyonight)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yarn1k14&layout=compact&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yar1k14&layout=compact&theme=tokyonight)
 
 ---
 
